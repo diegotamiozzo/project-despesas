@@ -1,0 +1,6 @@
+{
+  "name": "Despensa — Controle de Supermercado",
+  "description": "Leia fotos de notas fiscais de supermercado e acompanhe os gastos mensais e a variação de preços da família.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
